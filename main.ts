@@ -1,4 +1,5 @@
-// THE LAST SIGNAL — make.fun roguelike deckbuilder entry (Node 22, stdlib only).
+// THE LAST SIGNAL — signal-frequency roguelike deckbuilder (Node 22, stdlib only).
+// Chain same-frequency cards, read exact enemy intents, reach the Choir Engine.
 // Copies game/ and screenshots/ to /output (MAKEFUN_OUTPUT_DIR outside the
 // grader) and writes dossier.json with the vendored make.fun library.
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
